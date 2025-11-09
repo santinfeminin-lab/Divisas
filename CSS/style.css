@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+header{
+    padding: 50px;
+    background-color: antiquewhite;
+    font-size: 32px;
+}
+main{
+    padding: 50px;
+    justify-items: center;
+}
+form{
+    border: 1px solid black;
+    width: 700px;
+    padding: 30px;
+    margin: 100px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+img{
+    height: 50px;
+    width: 100px;
+    margin: 50px 30px;
+}
+
+#container{
+    display: flex;
+}
+
+#diner{
+    margin: 60px 60px 0 30px;
+}
+#signo{
+    font-size: 22px;
+}
+#dinero{
+    padding: 10px;
+}
+#moneda{
+    padding: 8px 50px;
+}
+#moneda, #convertion{
+    margin-top: 18px;
+}
+#convertion label{
+    font-size: 22px;
+}
+#containerDos{
+    display: flex
+}
+
+#btn{
+    padding: 15px 45px;
+    font-size: 16px;
+    background-color: cornflowerblue;
+    border-radius: 10px;
+    position: absolute;
+    left: 475px;
+}
+
+#resultado{
+    font-size: 25px;
+    margin-right: -125px;
+    margin-top: 10px;
+}

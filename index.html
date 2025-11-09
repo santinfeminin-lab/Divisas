@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<header>
+    Calculadora De Divisas
+</header>
+<body>
+    <main>
+        <form id="formulario">
+            <h2>Ingresa la cantidad a convertir</h2>
+            <br>
+
+            <section id="container">
+                <article id="diner">
+                    <label id="signo" for="dinero">$</label>
+                    <input id="dinero" type="number" placeholder="Ejemplo: 2000">
+                </article>
+                <article id="convertion">
+                    <label>Monedad de converción</label>
+                    <br>
+                    <select id="moneda">
+                        <option value="Dolar">Dolar</option>
+                        <option value="Euro">Euro</option>
+                        <option value="Yen">Yen</option>
+                        <option value="Yuan">Yuan</option>
+                    </select>
+                </article>
+                <img src="IMG/US.jpg" alt="Bandera" id="IMGPais">
+            </section>
+
+            <section id="containerDos">
+                <input type="submit" value="Calcular" id="btn">
+                <p id="resultado">0</p>
+            </section>
+        </form>
+    </main>
+
+    <script src="JS/miScript.js"></script>
+</body>
+</html>
